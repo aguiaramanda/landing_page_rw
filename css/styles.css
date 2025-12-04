@@ -1,0 +1,194 @@
+ body {
+            background-color: #F8F0EC;
+            font-family: 'Inter', sans-serif;
+            color: #34372F;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: #34372F;
+        }
+
+        /* Paleta */
+        :root {
+            --branco: #FFFFFF;
+            --cor-fundo: #F8F0EC;
+            --cor-verde: #787E6C;
+            --cor-verde-escuro: #34372F;
+            --cor-marrom: #B16842;
+        }
+
+        .navbar {
+            background-color: #ffffff !important;
+        }
+
+        .navbar-nav .nav-link {
+            color: #34372F !important;
+            font-weight: 500;
+            margin-left: 14px;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: var(--cor-marrom) !important;
+        }
+
+        .btn-primary {
+            background-color: var(--cor-marrom) !important;
+            border-color: var(--cor-marrom) !important;
+        }
+
+        .btn-primary:hover {
+            opacity: .9;
+        }
+
+        .section {
+            padding: 30px 0;
+        }
+
+        .depoimento {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 6px solid var(--cor-verde);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        footer {
+            background: var(--cor-verde-escuro);
+            color: white;
+            padding: 40px 0;
+        }
+
+        /* Compensar menu fixo no topo */
+        #inicio {
+            padding-top: 120px;
+            background-color: var(--cor-fundo);
+        }
+        #quem-sou {
+            background-color: var(--cor-marrom);
+        }
+        #quem-sou h2{
+            color: var(--cor-fundo);
+        }
+        #tratamentos {
+            background-color: var(--branco);
+        }
+        #beneficios {
+            background-color: var(--cor-fundo);
+        }
+        #depoimentos {
+            background-color: var(--branco);
+        }
+
+        .tratamento-card {
+            background: var(--branco);
+            border-radius: 16px;
+            min-height: 220px;
+            transition: all 0.3s ease;
+            border: 1px solid #eee;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        }
+
+        .tratamento-card i {
+            font-size: 38px;
+            color: var(--cor-marrom);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .tratamento-card h5 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 10px;
+            color: var(--cor-verde-escuro);
+        }
+
+        .tratamento-card p {
+            font-size: 15px;
+            color: #555;
+        }
+
+        .tratamento-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+            border-color: var(--cor-marrom);
+        }
+
+        .beneficios-card {
+            background: var(--cor-fundo); 
+            border-left: 6px solid var(--cor-marrom);
+        }
+
+        .beneficios-card i{
+            font-size:40px; 
+            color:var(--cor-marrom);
+        }
+
+        .depoimento-card {
+            background: var(--cor-fundo);
+            border-radius: 20px;
+            min-height: 220px;
+            position: relative;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+        }
+
+        .depoimento-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+        }
+
+        .depoimento-card p {
+            font-size: 16px;
+            color: #444;
+            margin-top: 30px;
+        }
+
+        .aspas {
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 80px;
+            color: var(--cor-verde);
+            font-family: 'Playfair Display', serif;
+            line-height: 1;
+            opacity: 0.25;
+        }
+
+        .autor {
+            display: block;
+            margin-top: 20px;
+            font-weight: 600;
+            color: var(--cor-verde-escuro);
+        }
+
+        .depoimento-link {
+            color: var(--cor-verde);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .depoimento-link:hover {
+            color: var(--cor-marrom);
+            text-decoration: underline;
+        }
+
+        .lista-especialidades {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 10px;
+        }
+
+        .lista-especialidades li {
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 22px;
+        }
+
+        .lista-especialidades li::before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: #F8F0EC;
+            font-weight: bold;
+        }
