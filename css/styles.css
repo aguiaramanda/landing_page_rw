@@ -72,13 +72,16 @@
             color: var(--cor-fundo);
         }
         #tratamentos {
-            background-color: var(--branco);
-        }
-        #beneficios {
             background-color: var(--cor-fundo);
         }
+        #beneficios {
+            background-color: var(--cor-marrom);
+        }
+        #beneficios h2 {
+            color: var(--branco);
+        }
         #depoimentos {
-            background-color: var(--branco);
+            background-color: var(--cor-fundo);
         }
 
         .tratamento-card {
@@ -116,7 +119,7 @@
 
         .beneficios-card {
             background: var(--cor-fundo); 
-            border-left: 6px solid var(--cor-marrom);
+            border-left: 6px solid var(--cor-fundo);
         }
 
         .beneficios-card i{
